@@ -1,0 +1,16 @@
+## Project: Python and Chatterbot Simple Q&A Chatbot.
+
+### Project Overview:
+The project illustrates the development of a basic question and answer chatbot in Python and ChatterBot, a machine-learning conversational dialog engine. The chatbot communicates with the individual users via terminal interface and responds by generating answers based on its known conversation collections.
+
+### Files Included:
+1. chatbot.py - Python code that is used to build and communicate with the chatbot.
+2. requirements.txt - Dependencies that are needed in the project.
+
+### Dependencies:
+1. Django (Recommended Version: 3.x or higher)
+2. ChatterBot (v1.0.5 or higher)
+3. ChatterBot_corpus
+
+### Setup Instructions:
+In order to establish the project, the repository must be cloned to the local machine first. The second step is to install the necessary dependencies with the help of the following command in the terminal pip install -r requirements.txt. Upon installation of the dependencies, run the chatbot by typing the following command python chatbot.py. This will start the chatbot, and one can communicate using the terminal.
